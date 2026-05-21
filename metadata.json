@@ -1,0 +1,6 @@
+{
+  "name": "Hafiz Mobile Shop",
+  "description": "Pakistan's premium luxury VIP mobile marketplace featuring high-end devices, real-time catalog, original accessories, and futuristic UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
